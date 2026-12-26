@@ -41,7 +41,7 @@ Contain of information about technology spesification
 
 ## Compability
 
-Contain of compability of subject to another technology
+Contain of compability of subject to another technology, using table for this kind of informtion.
 
 ## Reference
 
