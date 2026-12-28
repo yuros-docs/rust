@@ -2,10 +2,10 @@
 date: 2026-12-28T20:00:00+07:00
 title: "Rust Nested Loops"
 group: "Rust Loops"
-sorts: 1
+sorts: 10
 terms: "programing"
 owner: Sinta Nurjannah
-description: "Panduan dan dokumentasi mengenai konsep perulangan bersarang (nested loops), tabel perkalian, penggunaan break, serta loop labels pada bahasa pemrograman Rust."
+description: "A guide and documentation on the concepts of nested loops, multiplication tables, the use of breaks, and loop labels in the Rust programming language." 
 ---
 
 ## General
