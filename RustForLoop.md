@@ -2,10 +2,10 @@
 date: 2026-12-28T19:00:00+07:00
 title: "Rust For Loop"
 group: "Rust"
-sorts: 1
+sorts: 9
 terms: "programming"
 owner: "Sinta Nurjannah"
-description: "Dokumentasi perulangan for, rentang eksklusif dan inklusif, loop, while, serta kontrol break dan continue di Rust."
+description: "Documentation of for loops, exclusive and inclusive ranges, loops, while loops, and break and continue control in Rust."
 ---
 
 ## General
