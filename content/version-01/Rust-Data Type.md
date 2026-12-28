@@ -91,4 +91,4 @@ fn main() {
 - Cocok untuk *web server*, *game*, sistem operasi, dan kebutuhan komputasi berkinerja tinggi.
 
 ## Reference
-- W3Schools. (n.d.). Rust data types. W3Schools. https://www.w3schools.com/rust/rust_data_types.php
+- W3Schools. (n.d.). Rust data types. W3Schools. https://www.w3schools.com/rust/rust_data_types.php)
