@@ -1,11 +1,11 @@
 --- 
-date: 2026-12-24
+date: 2026-12-28
 title: "Rust Operators Code Challenge"
 group: "Rust"
 sorts: 23
 terms: "programing"
 owner: hasan sabiq
-description: "Tantangan kode operator pembagian, sisa bagi (modulo), dan perbandingan pada bahasa pemrograman Rust"
+description: "Challenges involving division, remainder (modulo), and comparison operators in the Rust programming language"
 --- 
 
 
