@@ -2,7 +2,7 @@
 date: 2026-12-27T00:50:00+07:00
 title: "Rust Data Structures"
 group: "rust"
-sorts: 1
+sorts: 26
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi struktur data di Rust (Array, Vector, Tuple, dan HashMap) beserta lima contoh penerapan kode dan output-nya."
