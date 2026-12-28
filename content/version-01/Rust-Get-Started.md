@@ -20,7 +20,7 @@ Untuk membuat proyek Rust baru, gunakan Cargo (manajer paket dan build tool resm
 
 | Perintah / File                     | Fungsi / Deskripsi                                                |
 |-------------------------------------|-------------------------------------------------------------------|
-| curl https://sh.rustup.rs -sSf | sh | Untuk mengunduh dan menginstal Rust melalui terminal              |
+| curl https://sh.rustup.rs -sSf  sh  | Untuk mengunduh dan menginstal Rust melalui terminal              |
 | rustc --version                     | Untuk memeriksa apakah Rust sudah terinstal beserta nomor versinya|
 | cargo new my_project                | Untuk membuat proyek aplikasi biner Rust baru bernama my_project  |
 | Cargo.toml                          | File konfigurasi dan pengaturan proyek Rust                       |
