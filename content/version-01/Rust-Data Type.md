@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 11:00+07:00
+date: 2026-12-25T11:00:00+07:00
 title: "Rust Data Types"
 group: "Rust Tutorial"
 sorts: 6
@@ -91,4 +91,4 @@ fn main() {
 - Cocok untuk *web server*, *game*, sistem operasi, dan kebutuhan komputasi berkinerja tinggi.
 
 ## Reference
-- W3Schools. (n.d.). Rust data types. W3Schools. https://www.w3schools.com/rust/rust_data_types.php)
+- W3Schools. (n.d.). Rust data types. W3Schools. [https://www.w3schools.com/rust/rust_data_types.php]
