@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:53:16+07:00
 title: "Rust Match Code Challenge"
 group: "Rust"
 sorts: 20
