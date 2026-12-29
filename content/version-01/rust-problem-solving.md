@@ -26,7 +26,7 @@ Langkah-langkah dalam Rust Problem Solving meliputi:
 
 5. Memperbaiki Kesalahan: Memeriksa dan memperbaiki kode jika ditemukan kesalahan.
 ## Example
-### Code snippet 1 1 - Menghitung Luas Persegi Panjang
+### Code snippet 1 - Menghitung Luas Persegi Panjang
 ```
 fn main() {
     let panjang = 10;
