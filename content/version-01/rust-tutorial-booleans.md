@@ -10,6 +10,8 @@ description: "Introduction to the boolean data type in Rust: creating variables,
 
 ## General
 
+Tipe data boolean pada bahasa pemrograman Rust
+
 ### Booleans
 
 Dalam pemrograman, sering sekali kita memerlukan tipe data yang hanya memiliki salah satu dari dua nilai, seperti:
@@ -177,15 +179,15 @@ Maaf, saldo tidak mencukupi.
 
 ## Technical Summary
 
---
+Tidak ada pada halaman ini
 
 ## Specifications
 
---
+Tidak ada pada halaman ini
 
 ## Compatibility
 
---
+Tidak ada pada halaman ini
 
 ## Reference
 
