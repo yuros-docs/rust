@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 02:00:00 +0700
+date: 2026-12-29T02:00:00+07:00
 title: "Rust If...Else"
 group: "Rust"
 sorts: 16
