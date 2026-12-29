@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Rust Variable Names"
 group: "Rust"
 sorts: 38
-terms: "Rust Variables"
-owner: Divania Choirunnisa
+terms: "programing"
+owner: "Divania-Choirunnisa"
 description: "explains Rust variable naming rules, reserved keywords, snake_case conventions, and the importance of using clear and descriptive variable names."
 ---
 ## General
@@ -119,8 +119,9 @@ Rust menggunakan snake_case untuk variabel dan fungsi, UPPER_SNAKE_CASE untuk ko
 Tidak dibahas pada halaman ini
 
 ## Compability
-
-Tidak dibahas pada halaman ini
+**Aspek** | **Kompabilitas**
+----------|-----------------
+Tidak dibahas pada halaman ini | Tidak dibahas pada halaman ini
 
 ## Reference
 
