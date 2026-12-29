@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-28
 title: "Rust Borrowing and References"
 group: "Rust"
-sorts: 1
+sorts: 3
 terms: "programing"
 owner: Syifa Nayla Putri
 description: "Dokumentasi peminjaman nilai dan referensi pada Rust"
