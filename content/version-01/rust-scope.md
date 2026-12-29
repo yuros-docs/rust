@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T13:07:00+07:00
 title: "Rust Scope"
 group: "Rust"
 sorts: 29
