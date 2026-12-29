@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-29T20:21:00+07:00
 title: "Apa Itu Rust?"
 group: "Rust"
 sorts: 1
