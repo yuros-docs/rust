@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "Rust Options"
 group: "Rust"
 sorts: 50
-terms: "Rust Data Structures"
-owner: Divania Choirunnisa
+terms: "programing"
+owner: "Divania-Choirunnisa"
 description: "explains Rust's Option enum, including Some and None, and how to handle optional values using match, if let, and default values."
 ---
 
@@ -167,7 +167,9 @@ Tidak dibahas pada halaman ini
 
 ## Compability
 
-Tidak dibahas pada halaman ini
+**Aspek** | **Kompabilitas**
+----------|----------------
+Tidak dibahas di halaman ini | Tidak dibahas di halaman ini
 
 ## Reference
 
