@@ -2,7 +2,7 @@
 date: 2026-12-29T08:54:00+07:00
 title: "Rust Syntax"
 group: "rust"
-sorts: 
+sorts: 1
 terms: "programing"
 owner: Rizziq Akbar
 description: "Documentation for Rust syntax fundamentals, including the fn main() entry point, the println!() macro, semicolons, whitespace handling, and the main function keyword exercise."
