@@ -102,7 +102,7 @@ Keliling persegi panjang: 30
 Dalam membuat program menggunakan Rust, keamanan dan ketelitian dalam mengolah data tetap perlu diperhatikan. Beberapa hal yang sebaiknya dilakukan antara lain:
 ## Technical Summary
 Rust Problem Solving merupakan proses penyelesaian masalah menggunakan Rust melalui lima tahapan, yaitu memahami masalah, merencanakan solusi, menulis kode, menguji program, dan memperbaiki kesalahan.
-## Specifications
+## Spesifications
 - Programming Language: Rust.
 - Main Function: Menggunakan `fn main()` sebagai fungsi utama yang menjadi awal program dijalankan.
 - Variables: Menggunakan `let` untuk membuat variabel dan menyimpan nilai.
@@ -111,7 +111,7 @@ Rust Problem Solving merupakan proses penyelesaian masalah menggunakan Rust mela
 - Output: Menggunakan `println!()` untuk menampilkan hasil program ke layar.
 - Formatting: Menggunakan `{}` sebagai tempat untuk menampilkan nilai variabel dalam teks.
 - Compilation: Program Rust perlu dikompilasi sebelum dijalankan.
-## Compatibility
+## Compability
 | Component | Compatibility |
 |:---|:---|
 | Rust | Mendukung pembuatan program untuk menyelesaikan berbagai masalah melalui perhitungan dan pengolahan data. |
