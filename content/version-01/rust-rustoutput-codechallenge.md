@@ -1,7 +1,7 @@
 ---
 date: 2026-12-27 23:01:00 +0700
 title: Rust Output Code Challenge
-group: Rust Tutorial
+group: Rust 
 sorts: 25
 terms: programing
 owner: Salma Talitha Hidayat
