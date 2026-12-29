@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "Rust Closures"
 group: "Rust"
 sorts: 60
-terms: "progaming"
+terms: "programing"
 owner: Mutiara Rengganis
 description: "Penjelasan closure pada Rust beserta contoh kode dan outputnya"
 ---
@@ -29,7 +29,9 @@ Closure cocok untuk tugas singkat, misalnya menghitung denda atau menyaring daft
 
 Semua contoh berikut telah dikompilasi dengan `rustc` 1.75.0.
 
-###  code snipet 1: Membuat Closure
+###  code snipet 1
+
+**Membuat Closure**
 
 Parameter ditulis di antara dua garis vertikal. Tipe data boleh ditulis atau dibiarkan agar ditentukan oleh Rust.
 
@@ -50,7 +52,9 @@ Output:
 5
 ```
 
-###  code snipet 2: Closure Lebih dari Satu Baris
+###  code snipet 2
+
+**Closure Lebih dari Satu Baris**
 
 Jika langkahnya lebih dari satu, kode dibungkus dengan kurung kurawal. Baris terakhir tanpa titik koma menjadi hasilnya.
 
@@ -71,7 +75,9 @@ Output:
 Denda: Rp3000
 ```
 
-###  code snipet 3: Menangkap Variabel Sekitar (Capture)
+###  code snipet 3
+
+**Menangkap Variabel Sekitar (Capture)**
 
 Variabel `tarif` dibuat di luar closure, tetapi tetap bisa digunakan di dalamnya.
 
@@ -92,7 +98,9 @@ Rp2000
 Rp5000
 ```
 
-###  code snipet 4: Fungsi Biasa Tidak Bisa Capture
+###  code snipet 4
+
+**Fungsi Biasa Tidak Bisa Capture**
 
 Contoh ini **sengaja salah**. Fungsi yang dibuat dengan `fn` tidak dapat memakai variabel `tarif` di sekitarnya.
 
@@ -126,7 +134,9 @@ For more information about this error, try `rustc --explain E0434`.
 
 Solusinya adalah memakai closure seperti pada contoh 3.
 
-###  code snipet 5: Closure pada Method Vector
+###  code snipet 5
+
+**Closure pada Method Vector**
 
 `retain()` hanya menyisakan data yang memenuhi syarat. Closure menerima *reference* ke setiap item, sehingga nilainya diambil dengan `*`.
 
