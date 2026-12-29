@@ -41,11 +41,11 @@ Kondisi yang sama juga berlaku untuk kata kuni. Rust menggunakan kata-kata seper
 
 ### Gunakan Snake_Case
 Ketika nama variabel terdiri lebih dari satu kata, Programmer Rust biasanya menulis semua hurufnya dengan huruf kecil dan menaruh garis bawah diantara kata. Gaya penamaan ini disebut `Snake_Case`:
-Style | Contoh | Digunakan untuk
-------|--------|----------------
-snake_case | `first_name`, `total_score` | Variabel dan fungi
-UPPER_SNAKE_CASE | `MAX_SPEED` | Konstanta
-UpperCamelCase | `Person`, `Direction` | Structs dan enums (akan dipelajari nanti)
+| Style | Contoh | Digunakan untuk |
+| ------|--------|---------------- |
+| snake_case | `first_name`, `total_score` | Variabel dan fungsi |
+| UPPER_SNAKE_CASE | `MAX_SPEED` | Konstanta |
+| UpperCamelCase | `Person`, `Direction` | Structs dan enums (akan dipelajari nanti) |
 Jika menggunakan gaya penamaan lain, misal `firstName`, program tetap bisa berjalan. Tetapi, ketika dikompilasi di komputer, compiler Rust akan memberi peringatan: `variable firstName should have a snake case name` (variabel `firstName` harus memakai gaya penamaan snake case ). Compiler juga menyarankan nama `first_name`.
 
 ### Pilih Nama yang Jelas
@@ -119,9 +119,9 @@ Rust menggunakan snake_case untuk variabel dan fungsi, UPPER_SNAKE_CASE untuk ko
 Tidak dibahas pada halaman ini
 
 ## Compability
-**Aspek** | **Kompabilitas**
-----------|-----------------
-Tidak dibahas pada halaman ini | Tidak dibahas pada halaman ini
+| **Aspek** | **Kompabilitas** |
+|----------|------------------- |
+| Tidak dibahas pada halaman ini | Tidak dibahas pada halaman ini. | 
 
 ## Reference
 
