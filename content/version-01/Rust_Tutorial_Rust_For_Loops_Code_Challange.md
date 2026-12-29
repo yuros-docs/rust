@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: Rust For Loop Code Challange
 group: Rust
-sorts: 1
+sorts: 8
 terms: programing
 owner: Ammadhita Aurelia Putri
-description: Penjelasan mengenai penggunaan for loop dalam bahasa pemrograman Rust untuk melakukan perulangan, menemukan bilangan genap, dan menghitung jumlah bilangan.
+description: An explanation of how to use a `for` loop in the Rust programming language to perform iterations, identify even numbers, and calculate the sum of numbers.
 ---
 
 ## General
