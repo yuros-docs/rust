@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T06:05:00+07:00
 title: "Rust While Loops"
 group: "Rust While Loops"
 sorts: 42
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "An introduction to the syntax, execution flow, and practical usage of conditional while loops in the Rust programming language."
 ---
