@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-29T
 title: "Rust Closures"
 group: "Rust"
 sorts: 60
