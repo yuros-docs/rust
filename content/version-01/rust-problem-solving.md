@@ -1,11 +1,15 @@
 ---
-date: date: 2026-12-27T11:21:00+07:00
-title: Rust Problem Solving
-group: Rust Problem Solving
-sorts: 1
-terms: Programming, rust, problem solving
-owner: Shofi Naqiyya Zahida
-description: Learning step by step how to solve problem in Rust language
+date: 2026-12-27T11:21:00+07:00
+title: "Rust Problem Solving"
+group: "Rust Problem Solving"
+sorts: 58
+terms:
+  - Programming
+  - rust
+  - problem solving
+owner:
+  - Shofi Naqiyya Zahida
+description: "Learning step by step how to solve problem in Rust language"
 ---
 ## General
 Rust Problem Solving adalah cara menyelesaikan suatu masalah menggunakan bahasa pemrograman Rust. Proses ini meliputi memahami masalah, merencanakan solusi, menulis kode, menguji program, dan memperbaiki kesalahan jika ditemukan.
