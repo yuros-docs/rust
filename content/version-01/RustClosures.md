@@ -2,8 +2,8 @@
 date: 2026-12-29T09:00:00+07:00
 title: "Rust Closures"
 group: "Rust"
-sorts: 2
-terms: "programing"
+sorts: 60
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan closure pada Rust beserta contoh kode dan outputnya"
 ---
