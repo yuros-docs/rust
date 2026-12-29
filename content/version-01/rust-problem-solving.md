@@ -1,16 +1,15 @@
 ---
-date: 2026-12-27 11:21:00 +0700
+date: date: 2026-12-27T11:21:00+07:00
 title: Rust Problem Solving
 group: Rust Problem Solving
-sorts: 4
+sorts: 58
 terms: Programming, rust, problem solving
 owner: Shofi Naqiyya Zahida
 description: Learning step by step how to solve problem in Rust language
 ---
 ## General
 Rust Problem Solving adalah cara menyelesaikan suatu masalah menggunakan bahasa pemrograman Rust. Proses ini meliputi memahami masalah, merencanakan solusi, menulis kode, menguji program, dan memperbaiki kesalahan jika ditemukan.
-
-## Attributes
+## Attribute
 Langkah-langkah dalam Rust Problem Solving meliputi:
 
 1. Memahami Masalah: Mengetahui tujuan dan hal yang diminta dalam suatu permasalahan.
@@ -99,7 +98,7 @@ Keliling persegi panjang: 30
 Dalam membuat program menggunakan Rust, keamanan dan ketelitian dalam mengolah data tetap perlu diperhatikan. Beberapa hal yang sebaiknya dilakukan antara lain:
 ## Technical Summary
 Rust Problem Solving merupakan proses penyelesaian masalah menggunakan Rust melalui lima tahapan, yaitu memahami masalah, merencanakan solusi, menulis kode, menguji program, dan memperbaiki kesalahan.
-## Spesifications
+## Specifications
 - Programming Language: Rust.
 - Main Function: Menggunakan `fn main()` sebagai fungsi utama yang menjadi awal program dijalankan.
 - Variables: Menggunakan `let` untuk membuat variabel dan menyimpan nilai.
@@ -108,7 +107,7 @@ Rust Problem Solving merupakan proses penyelesaian masalah menggunakan Rust mela
 - Output: Menggunakan `println!()` untuk menampilkan hasil program ke layar.
 - Formatting: Menggunakan `{}` sebagai tempat untuk menampilkan nilai variabel dalam teks.
 - Compilation: Program Rust perlu dikompilasi sebelum dijalankan.
-## Compability
+## Compatibility
 | Component | Compatibility |
 |:---|:---|
 | Rust | Mendukung pembuatan program untuk menyelesaikan berbagai masalah melalui perhitungan dan pengolahan data. |
