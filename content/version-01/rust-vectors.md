@@ -1,142 +1,162 @@
 ---
-date: 2026-12-28T23:55:00+07:00
+date: 2026-12-29T15:52:00+07:00
 title: "Rust Vectors"
 group: "Rust"
 sorts: 54
 terms: "programing"
 owner: Ahmad Haikal Farrih
-description: "Explanation of how to use Vectors (Vec) in Rust to store a list of elements with a dynamic size."
+description: "Overview of Rust vectors as resizable arrays, covering creation with vec!, indexing, push, pop, insert, remove, length, and borrowing in loops."
 ---
 
 ## General
 
-*Vector* adalah struktur data pada bahasa pemrograman Rust yang digunakan untuk menyimpan sekumpulan elemen dengan tipe data yang sama. Berbeda dengan *array* yang ukurannya tetap, ukuran *vector* dapat bertambah atau berkurang secara dinamis saat program berjalan.
+Dalam bahasa pemrograman Rust, *vector* adalah *array* yang ukurannya dapat diubah (*resizable array*). Berbeda dengan *array* biasa yang ukurannya tetap, *vector* dapat bertambah besar atau mengecil selama program berjalan.
 
-*Vector* umumnya dibuat menggunakan makro `vec![]`. Untuk dapat mengubah isi elemen atau menambahkan/menghapus data di dalam *vector*, variabel tersebut harus dideklarasikan menggunakan kata kunci `mut` (*mutable*). Beberapa metode dasar yang sering digunakan pada *vector* meliputi `push()` untuk menambah elemen di akhir, `pop()` untuk menghapus elemen terakhir, `insert()` untuk menyisipkan elemen pada indeks tertentu, `remove()` untuk menghapus elemen berdasarkan indeks, dan `len()` untuk mengetahui jumlah elemen.
+Untuk membuat *vector* baru, Rust menyediakan makro `vec!`. Elemen di dalam *vector* dapat diakses menggunakan nomor indeks yang dimulai dari `0`, sama seperti pada *array*. Jika ingin mengubah nilai elemen tertentu atau menambah dan menghapus elemen, *vector* tersebut wajib dideklarasikan bersifat *mutable* menggunakan kata kunci `mut`.
+
+Penambahan elemen baru di bagian akhir dilakukan dengan metode `push()`, sedangkan penghapusan elemen terakhir dilakukan dengan `pop()`. Selain di akhir, *vector* juga mendukung penyisipan elemen pada indeks tertentu menggunakan `insert()` dan penghapusan pada indeks tertentu menggunakan `remove()`. Namun, menambah atau menghapus elemen di bagian awal *vector* lebih lambat dibandingkan di bagian akhir karena seluruh elemen lainnya harus bergeser posisinya.
+
+Untuk mengetahui jumlah elemen di dalam *vector*, digunakan metode `.len()`. Saat melakukan perulangan dengan `for`, sebaiknya gunakan referensi (`&nama_vector`) agar *vector* dipinjam (*borrowing*) dan tidak dipindahkan kepemilikannya (*move*), sehingga *vector* tetap dapat digunakan kembali setelah perulangan selesai.
 
 ## Attribute
 
-* **Dinamis**: Ukuran *vector* dapat berubah selama waktu eksekusi (*runtime*).
-* **Tipe data seragam**: Seluruh elemen di dalam satu *vector* harus memiliki tipe data yang sama.
-* **Indeks berbasis nol**: Elemen pertama berada pada indeks `0`.
-* **Mutability**: Memerlukan kata kunci `mut` untuk memodifikasi, menambah, atau menghapus elemen.
+* **`vec![...]`**: Makro untuk membuat *vector* baru beserta elemen awalnya.
+* **`mut`**: Kata kunci agar *vector* dapat diubah nilainya, ditambah, atau dikurangi elemennya.
+* **`[index]`**: Mengakses atau mengubah nilai elemen pada posisi indeks tertentu (dimulai dari `0`).
+* **`push(value)`**: Menambahkan satu elemen baru di bagian akhir *vector*.
+* **`pop()`**: Menghapus elemen terakhir dari *vector*.
+* **`insert(index, value)`**: Menyisipkan elemen baru pada posisi indeks tertentu.
+* **`remove(index)`**: Menghapus elemen pada posisi indeks tertentu.
+* **`.len()`**: Mengembalikan jumlah elemen yang ada di dalam *vector*.
+* **`&` (*borrowing*)**: Meminjam *vector* saat perulangan `for` agar kepemilikannya tidak berpindah dan tetap bisa dipakai setelahnya.
 
 ## Example
 
 ### code snipet 1
 
-Membuat *vector* berisi daftar nilai ujian dan mengakses nilai pada indeks pertama.
+Membuat *vector*, mengakses elemen pertama dengan indeks, dan mengubah nilainya menggunakan `mut`.
 
 ```rust
 fn main() {
-    let scores = vec![85, 90, 78];
-    println!("First score: {}", scores[0]);
+    let mut colors = vec!["red", "green", "blue"];
+    println!("Warna pertama: {}", colors[0]);
+
+    colors[0] = "yellow";
+    println!("Warna pertama setelah diubah: {}", colors[0]);
 }
 ```
 
 **Output:**
 
 ```text
-First score: 85
+Warna pertama: red
+Warna pertama setelah diubah: yellow
 ```
 
 ### code snipet 2
 
-Mengubah data kota tujuan di dalam *vector* yang bersifat *mutable* (`mut`).
+Menambahkan elemen di akhir dengan `push()` dan menghapus elemen terakhir dengan `pop()`.
 
 ```rust
 fn main() {
-    let mut cities = vec!["Jakarta", "Bandung", "Surabaya"];
-    cities[1] = "Yogyakarta";
-    println!("Updated destination: {}", cities[1]);
+    let mut scores = vec![75, 80];
+    scores.push(90);
+    println!("Setelah push: {:?}", scores);
+
+    scores.pop();
+    println!("Setelah pop: {:?}", scores);
 }
 ```
 
 **Output:**
 
 ```text
-Updated destination: Yogyakarta
+Setelah push: [75, 80, 90]
+Setelah pop: [75, 80]
 ```
 
 ### code snipet 3
 
-Menambahkan tugas baru ke dalam daftar menggunakan metode `push()`.
+Menyisipkan elemen di awal dan di tengah *vector* menggunakan `insert()`.
 
 ```rust
 fn main() {
-    let mut tasks = vec!["Belajar Rust", "Membuat catatan"];
-    tasks.push("Mengumpulkan tugas");
-    println!("{:?}", tasks);
+    let mut books = vec!["Algoritma", "Jaringan"];
+    books.insert(0, "Basis Data");
+    books.insert(2, "Katalogisasi");
+    println!("{:?}", books);
 }
 ```
 
 **Output:**
 
 ```text
-["Belajar Rust", "Membuat catatan", "Mengumpulkan tugas"]
+["Basis Data", "Algoritma", "Katalogisasi", "Jaringan"]
 ```
 
 ### code snipet 4
 
-Menghapus elemen pada indeks tertentu menggunakan metode `remove()`.
+Menghapus elemen pertama dengan `remove(0)` dan menampilkan jumlah elemen dengan `.len()`.
 
 ```rust
 fn main() {
-    let mut numbers = vec![10, 20, 30, 40];
-    numbers.remove(2);
-    println!("{:?}", numbers);
+    let mut queue = vec!["Antrean A", "Antrean B", "Antrean C"];
+    queue.remove(0);
+    println!("Sisa antrean: {:?}", queue);
+    println!("Jumlah antrean: {}", queue.len());
 }
 ```
 
 **Output:**
 
 ```text
-[10, 20, 40]
+Sisa antrean: ["Antrean B", "Antrean C"]
+Jumlah antrean: 2
 ```
 
 ### code snipet 5
 
-Menghitung total harga barang dari seluruh elemen di dalam *vector* menggunakan perulangan `for` dan menampilkan jumlah item dengan `len()`.
+Melakukan perulangan `for` dengan *borrowing* (`&`) agar *vector* tetap dapat digunakan setelah perulangan.
 
 ```rust
 fn main() {
-    let prices = vec![15000, 25000, 10000];
-    let mut total = 0;
-
-    println!("Total items: {}", prices.len());
-    for price in &prices {
-        total += price;
+    let cities = vec!["Jakarta", "Bandung", "Surabaya"];
+    for city in &cities {
+        println!("Kota: {}", city);
     }
-    println!("Total price: Rp{}", total);
+    println!("Total kota yang terdaftar: {}", cities.len());
 }
 ```
 
 **Output:**
 
 ```text
-Total items: 3
-Total price: Rp50000
+Kota: Jakarta
+Kota: Bandung
+Kota: Surabaya
+Total kota yang terdaftar: 3
 ```
 
 ## Security and Privacy
 
-Akses indeks di luar batas akan menyebabkan *panic* untuk mencegah pembacaan memori yang tidak sah.
+Perlu berhati-hati saat mengakses atau menghapus elemen berdasarkan indeks (`[index]` atau `remove(index)`). Mengakses indeks di luar batas ukuran *vector* akan menyebabkan *panic* saat program dijalankan.
 
 ## Technical Summary
 
-`Vec<T>` mengalokasikan data di memori *heap* dan mengelola kepemilikan (*ownership*) memori secara otomatis melalui mekanisme *borrowing* di Rust.
+*Vector* pada Rust dirancang untuk tumbuh dan menyusut secara efisien di bagian akhir menggunakan `push()` dan `pop()`. Operasi `insert()` maupun `remove()` di awal atau tengah memerlukan pergeseran elemen lain sehingga lebih lambat. Penggunaan `&` pada perulangan `for` mencegah perpindahan kepemilikan (*ownership move*).
 
 ## Spesifications
 
-* Bagian dari *standard library* Rust (`std::vec::Vec`).
-* Mendukung makro inisialisasi `vec![]`.
+* **Bahasa**: Rust (mendukung fitur dasar `Vec` melalui makro `vec!`).
+* **Tipe Data Koleksi**: *Resizable array* (ukuran dinamis saat *runtime*).
+* **Pengindeksan**: Berbasis nol (*zero-based index*).
 
 ## Compability
 
-| Teknologi | Status | Keterangan |
+| Lingkungan / Versi | Status Kompatibilitas | Keterangan |
 | :--- | :--- | :--- |
-| Rust (Standard Library) | Kompatibel | Tipe koleksi bawaan bahasa Rust. |
+| Rust (seluruh versi stabil) | Kompatibel penuh | `vec!`, `push()`, `pop()`, `insert()`, `remove()`, dan `.len()` tersedia di pustaka standar Rust. |
 
 ## Reference
 
-* W3Schools. (n.d.). *Rust Vectors*. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/rust/rust_vectors.php
+* W3Schools. (n.d.). *Rust Vectors*. Diakses pada 29 Desember 2026, dari https://www.w3schools.com/rust/rust_vectors.php
