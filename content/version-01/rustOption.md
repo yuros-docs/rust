@@ -167,9 +167,9 @@ Tidak dibahas pada halaman ini
 
 ## Compability
 
-**Aspek** | **Kompabilitas**
-----------|----------------
-Tidak dibahas di halaman ini | Tidak dibahas di halaman ini
+| **Aspek** | **Kompabilitas** |
+| ----------|------------------|
+| Tidak dibahas di halaman ini | Tidak dibahas di halaman ini |
 
 ## Reference
 
