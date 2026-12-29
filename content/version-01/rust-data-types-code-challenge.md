@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 10:52:00 +0700
+date: 2026-12-27T10:52:00+07:00
 title: Rust Data Types - Code Challenge
 group: Rust Tutorial
 sorts: 8
@@ -7,6 +7,25 @@ terms: Programming, rust, data types, integer, float, string, boolean, character
 owner: Shofi Naqiyya Zahida
 description: Example code of Rust's data types
 ---
+## General
+Rust memiliki beberapa tipe data yang digunakan untuk menyimpan berbagai jenis informasi. Setiap tipe data memiliki fungsi yang berbeda, seperti menyimpan bilangan bulat, angka desimal, teks, nilai benar atau salah, dan karakter.
+
+Dalam contoh ini, tipe data Rust diperkenalkan melalui program sederhana menggunakan variabel `let` dan perintah `println!()` untuk menampilkan hasilnya.
+## Attribute
+### 1. Integer
+`i32` digunakan untuk menyimpan bilangan bulat, seperti angka umur atau jumlah benda.
+### 2. Float
+`f64` digunakan untuk menyimpan angka desimal, seperti berat badan atau nilai pengukuran.
+### 3. String
+`&str` digunakan untuk menyimpan teks berupa string slice, seperti nama seseorang.
+### 4. Boolean
+`bool` digunakan untuk menyimpan nilai logika yang hanya memiliki dua kemungkinan, yaitu `true` atau `false`.
+### 5. Character
+`char` digunakan untuk menyimpan satu karakter Unicode, seperti huruf, angka, atau simbol.
+### 6. Variables
+`let` digunakan untuk membuat variabel yang menyimpan nilai dengan tipe data tertentu.
+### 7. Output
+`println!()` digunakan untuk menampilkan nilai variabel atau teks ke layar.
 ## Example
 ### Code snippet 1 - Integer
 ```
