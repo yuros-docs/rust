@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 09:00+07:00
+date: 2026-12-25T16:30:00+07:00
 title: "Kotlin Print Numbers"
 group: "Kotlin Tutorial"
 sorts: 64
@@ -94,4 +94,4 @@ fun main() {
 - Berjalan di berbagai sistem operasi/platform: Windows, Mac, Linux, Raspberry Pi, dan lainnya.
 
 ## Reference
-- W3Schools. (n.d.). Kotlin print numbers. W3Schools. (https://www.w3schools.com/kotlin/kotlin_output_numbers.php)
+- W3Schools. (n.d.). Kotlin print numbers. W3Schools. [https://www.w3schools.com/kotlin/kotlin_output_numbers.php]
