@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T22:52:00+07:00
-title: Generik pada Rust (Rust Generics)
-group: Rust
+title: "Generik pada Rust (Rust Generics)"
+group: "Rust"
 sorts: 61
-terms: "programming, rust, generics, trait bounds, generic structs
-owner: Muhammad Syafiq Misy'al
-description: A comprehensive guide to using Generics in the Rust programming language for writing flexible, reusable, and type-safe code.
+terms: "programming, rust, generics, trait bounds, generic structs"
+owner: "Muhammad Syafiq Misy'al"
+description: "A comprehensive guide to using Generics in the Rust programming language for writing flexible, reusable, and type-safe code."
 ---
 
 ## General
