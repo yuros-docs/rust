@@ -1,13 +1,14 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 10:37:00 +0700
 title: "Rust Constants"
 group: "Rust"
 sorts: 1
 terms: "programming"
 owner: "Firsya Faridah"
 description: "How to create constants in Rust and how they differ from variables."
+---
 
-*General
+## General
 Konstanta dipakai untuk menyimpan nilai yang tidak boleh berubah. Aturannya:
 - Dibuat dengan kata kunci const
 - Tipe datanya wajib ditulis, misalnya i32 atau char.
@@ -18,7 +19,7 @@ Beda dengan variabel:
 - Nilai: variabel let bisa diubah jika memakai mut, sedangkan const tidak bisa diubah.
 - Tipe data: pada let boleh tidak ditulis, sedangkan pada const wajib.
 
-*Contoh dari w3school
+## Contoh dari w3school
 Membuat Konstanta
 fn main() {
     const BIRTHYEAR: i32 = 1980;
@@ -31,13 +32,13 @@ Output:
 1980
 60
 
-*Attribute
+## Attribute
 - Kata kunci: const
 - Bentuk penulisan: const NAMA: tipe = nilai;
 - Penamaan yang disarankan: huruf kapital dengan garis bawah
 - Tingkat materi: pemula
 
-*Example
+## Example
 1. Code snippet 1: jumlah hari dalam seminggu
 fn main() {
     const HARI_PER_MINGGU: i32 = 7;
@@ -97,20 +98,20 @@ Harga: $25
 
 char menyimpan satu karakter dan ditulis dengan tanda kutip tunggal
 
-*Security and Privacy
+## Security and Privacy
 Konstanta tertanam di dalam program hasil kompilasi. Jangan menyimpan password, token, atau kunci rahasia sebagai konstanta.
 
-*Technical Summary
+## Technical Summary
 - Nilai konstanta harus bisa dihitung saar kompilasi
 - Konstanta tidak bisa memakai mut
 
-*Spesifications
+## Spesifications
 Aturan resmi konstanta dijelaskan dalam The Rust Reference, bagian Constant items.
 
-*Compability
+## Compability
 - Windows: Didukung
 - Linux: Didukung
 - MacOS: Didukung
 - WebAssembly: Didukung dengan target tambahan
 
-Reference: W3Schools. (n.d.). *Rust constants*. https://www.w3schools.com/rust/rust_constants.php
+## Reference: W3Schools. (n.d.). *Rust constants*. https://www.w3schools.com/rust/rust_constants.php
