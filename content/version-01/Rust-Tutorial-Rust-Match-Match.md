@@ -4,7 +4,8 @@ title: "Rust Match"
 group: "rust"
 sorts: 21
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner: 
+- "Andini Aida Ramadhani"
 description: "A guide to using the match expression in Rust for safe and exhaustive pattern matching, complete with basic syntax and practical examples."
 ---
 
