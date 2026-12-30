@@ -128,5 +128,5 @@ Perulangan pada contoh di atas tidak memproses data sensitif maupun input ekster
 | `std::ops::Range /RangeInclusive` | Penuh | Kompatibel dengan metode iterator standar seperti `.rev()` dan `.enumerate()` |
 
 ## Reference
-- The Rust Team. (n.d). *The Rust programing language: Control flow*. Diakses pada 28 Desember 2026 dari https://doc.rust-lang.org/book/ch03-05-control-flow.html
-- W3School. (n.d). *Rust for loop*. Diakses pada 28 Desember 2026 dari https://www.w3schools.com/rust/rust_loops_for.php
+- The Rust Team. (n.d.). *The Rust programing language: Control flow*. Diakses pada 28 Desember 2026 dari https://doc.rust-lang.org/book/ch03-05-control-flow.html
+- W3School. (n.d.). *Rust for loop*. Diakses pada 28 Desember 2026 dari https://www.w3schools.com/rust/rust_loops_for.php
