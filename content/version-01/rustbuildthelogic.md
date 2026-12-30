@@ -4,7 +4,7 @@ title: "Rust Build the Logic"
 group: "rust"
 sorts: 57
 terms: "programing"
-owner: Nayla Farah Nursetyowati 
+owner: Nayla-Farah-Nursetyowati 
 description: "Penjelasan dan contoh empat blok logika dasar pada Rust"
 ---
 
