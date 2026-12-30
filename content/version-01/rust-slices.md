@@ -1,8 +1,8 @@
 ---
 date: 2026-12-29T09:00:00+07:00
 title: "Rust Slices"
-group: ""
-sorts: 1
+group: "Rust"
+sorts: 30
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Dokumentasi mengenai konsep Rust Slices, cara mengambil sebagian data dari string dan array tanpa menyalin data aslinya, serta penerapannya dalam fungsi."
