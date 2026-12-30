@@ -2,7 +2,7 @@
 date: 2026-12-29T09:00:00+07:00
 title: "Code Challenge"
 group: "Rust"
-sorts: 1
+sorts: 11
 terms: "programing"
 owner: Mutiara Rengganis
 description: "Penjelasan function pada Rust beserta contoh kode dan outputnya"
