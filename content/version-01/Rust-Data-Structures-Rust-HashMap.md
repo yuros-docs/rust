@@ -4,7 +4,8 @@ title: "Rust HashMap"
 group: "rust"
 sorts: 47
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner: 
+- "Andini Aida Ramadhani"
 description: "A guide to using the HashMap data structure in Rust to store, access, update, remove, and iterate over key-value pairs."
 ---
 
