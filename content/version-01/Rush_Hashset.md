@@ -4,7 +4,8 @@ title: "Rust HashSet"
 group: "Rust"
 sorts: 48
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An explanation of HashSet in Rust, including how to create a set, insert and remove values, check whether values exist, iterate through elements, and perform set operations such as intersection and union."
 ---
 
