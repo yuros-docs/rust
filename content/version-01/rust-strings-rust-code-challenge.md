@@ -13,7 +13,7 @@ description: "Coding challenge for practicing mutable String manipulation in Rus
 ## General
 Halaman ini berisi tantangan kode untuk melatih penggunaan string yang dapat diubah (`String` dengan `let mut`) pada Rust, termasuk menambah teks dengan `push_str()`, menambah satu karakter dengan `push()`, merangkai informasi dengan makro `format!()`, menghitung panjang dengan `len()`, serta mencetak hasilnya menggunakan `println!()`.
 
-## Attributes
+## Attribute
 | Komponen / Metode | Pengertian |
 |---|---|
 | `let mut` | Mendeklarasikan variabel yang nilainya dapat diubah |
@@ -24,7 +24,7 @@ Halaman ini berisi tantangan kode untuk melatih penggunaan string yang dapat diu
 | `len()` | Mengembalikan panjang string dalam satuan byte |
 | `println!(...)` | Mencetak teks ke layar diikuti baris baru |
 
-## Examples
+## Example
 
 ### Challenge: Build a Greeting
 Buat `String` yang dapat diubah bernama `greeting` dari `"Hello"` dengan `String::from()`, tambahkan `", John"` dengan `push_str()`, tambahkan karakter `'!'` dengan `push()`, buat variabel `info` menggunakan `format!()`, lalu cetak `info`.
@@ -102,11 +102,11 @@ Tidak ada dampak langsung terhadap keamanan atau privasi karena seluruh data han
 ## Technical Summary
 Penggunaan `String` dengan `push_str()` dan `push()` memungkinkan penambahan teks secara dinamis di *heap*, sementara `format!()` menyusun string terformat tanpa memindahkan kepemilikan (*ownership*) argumen yang dipinjam.
 
-## Specifications
+## Spesifications
 Menggunakan tipe `std::string::String`, metode `push_str`, `push`, `len`, serta makro `format!` dan `println!` pada bahasa pemrograman Rust.
 
-## Compatibility
+## Compability
 Kompatibel dengan seluruh versi Rust Edition dan target kompilasi Rust.
 
-## References
+## Reference
 W3Schools Rust Strings Code Challenge: https://www.w3schools.com/rust/rust_challenges_strings.php
