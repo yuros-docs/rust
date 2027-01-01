@@ -3,22 +3,22 @@ date: 2026-12-29T02:37:00+07:00
 title: "Rust Loops"
 group: "Rust"
 sorts: 19
-terms: "programing"
+terms: "programming"
 owner: Pajrian Dzaky Ramadhan
-description: "Introduction to loops in Rust focusing on the loop construct, stopping execution with break, and returning values from a loop."
+description: "pengenalan perulangan di Rust: loop, menghentikan dengan break, dan mengembalikan nilai"
 ---
 ## General
 Perulangan menjalankan blok kode berulang kali selama syaratnya terpenuhi. Manfaatnya menghemat waktu, mengurangi kesalahan, dan membuat kode mudah dibaca. Misalnya, teks yang ingin dicetak 10 kali tidak perlu ditulis 10 baris.
-
+ 
 Rust punya tiga jenis perulangan: `loop`, `while`, dan `for`.
-
+ 
 **`loop`** adalah yang paling sederhana. Ia berjalan selamanya kalau tidak dihentikan. Program yang terjebak seperti ini harus dimatikan dengan `Ctrl + C`. Untuk berhenti, pakai `break`. Biasanya dibantu variabel penghitung: dimulai dari 1, ditambah 1 tiap putaran, lalu berhenti saat mencapai angka tertentu.
-
+ 
 **Mengembalikan nilai:** `loop` bisa menghasilkan nilai lewat `break nilai`, lalu disimpan ke variabel. Jika hasil loop disimpan ke variabel, harus ada titik koma (`;`) di akhirnya.
-
+ 
 Materi selanjutnya adalah `while`.
-
-## Attributes
+ 
+## Attribute
 | Kata kunci | Fungsi |
 |---|---|
 | `loop` | Perulangan tanpa syarat |
@@ -26,7 +26,7 @@ Materi selanjutnya adalah `while`.
 | `for` | Perulangan atas rentang atau kumpulan data |
 | `break` | Menghentikan perulangan, bisa membawa nilai |
 | `mut` | Membuat variabel bisa diubah |
-
+ 
 ## Example
 **1. Loop tanpa henti**
 ```rust
@@ -89,18 +89,25 @@ fn main() {
     println!("Total: {}", total); // 55
 }
 ```
-
-## Security dan Privacy
+ 
+## Security and Privacy
 Perulangan tanpa kondisi berhenti dapat membuat program macet dan menghabiskan CPU. Jika jumlah putaran bergantung pada input pengguna, beri batas maksimal.
-
+ 
 ## Technical Summary
 `loop` berulang sampai ada `break` (atau cara keluar lain) dan dapat menghasilkan nilai.
-
-## Specification
+ 
+## Spesifications
 Tidak ada spesifikasi teknis khusus di halaman sumber.
-
-## Compatibility
-Bagian dari bahasa Rust dan dapat dipakai di semua platform yang didukung Rust.
-
-## Referensi
-W3Schools, *Rust Loops*: https://www.w3schools.com/rust/rust_loops.php
+ 
+## Compability
+ 
+| Teknologi | Kompatibilitas |
+|---|---|
+| Linux | Mendukung |
+| Windows | Mendukung |
+| macOS | Mendukung |
+| WebAssembly | Mendukung |
+ 
+## Reference
+ 
+- W3Schools. (n.d.). *Rust loops*. Retrieved December 29, 2026, from https://www.w3schools.com/rust/rust_loops.php
