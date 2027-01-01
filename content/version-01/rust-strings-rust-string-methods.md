@@ -13,8 +13,7 @@ description: "Guide to built-in Rust string methods for changing case, trimming 
 ## General
 Selain membuat string, menambahkan teks dengan `push_str()`, dan menghitung panjangnya menggunakan `len()`, Rust menyediakan metode bawaan (*built-in methods*) untuk mengubah, mencari, dan membersihkan teks seperti menghapus spasi berlebih pada nama yang diketik pengguna.
 
-## Attributes
-
+## Attribute
 | Metode | Pengertian |
 |---|---|
 | `to_uppercase()` | Mengembalikan string baru dengan semua huruf menjadi huruf kapital |
@@ -33,7 +32,7 @@ Selain membuat string, menambahkan teks dengan `push_str()`, dan menghitung panj
 | `split_whitespace()` | Memecah string menjadi kata-kata berdasarkan spasi atau karakter kosong |
 | `repeat(n)` | Mengembalikan string yang diulang sebanyak `n` kali |
 
-## Examples
+## Example
 
 ### Uppercase and Lowercase
 Metode `to_uppercase()` dan `to_lowercase()` mengembalikan string baru dengan seluruh huruf yang telah diubah tanpa mengubah string aslinya.
@@ -382,11 +381,11 @@ Tidak ada dampak langsung terhadap keamanan atau privasi. Namun, hindari memoton
 ## Technical Summary
 Metode seperti `to_uppercase()`, `to_lowercase()`, dan `replace()` membuat `String` baru dengan kompleksitas waktu linear $O(n)$, sedangkan `trim()` dan `split()` mengembalikan irisan string (`&str`) tanpa alokasi salinan penuh.
 
-## Specifications
+## Spesifications
 Bagian dari pustaka standar Rust (`std::string::String` dan `&str`) dengan dukungan pengkodean UTF-8.
 
-## Compatibility
+## Compability
 Didukung penuh di seluruh versi dan target kompilasi Rust.
 
-## References
+## Reference
 W3Schools Rust Tutorial: https://www.w3schools.com/rust/rust_strings_methods.php
