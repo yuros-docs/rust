@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 07:00:00+07:00
+date: 2026-12-25T07:00:00+07:00
 title: "Rust Test Cases"
 group: "Rust"
 sorts: 59
