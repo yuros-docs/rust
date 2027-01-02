@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 23:01:00 +0700
+date: 2026-12-27T23:01:00+07:00
 title: Rust Output Code Challenge
 group: Rust 
 sorts: 25
